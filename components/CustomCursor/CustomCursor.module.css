@@ -1,0 +1,54 @@
+.cursor {
+  position: fixed;
+
+  width: 10px;
+  height: 10px;
+
+  background: #8b7dff;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  z-index: 99999;
+
+  transform: translate(-50%, -50%);
+
+  transition:
+    width .2s ease,
+    height .2s ease,
+    background .2s ease;
+}
+
+.cursorHover {
+  width: 20px;
+  height: 20px;
+}
+
+.cursorRing {
+  position: fixed;
+
+  width: 40px;
+  height: 40px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(139,125,255,.7);
+
+  pointer-events: none;
+
+  z-index: 99998;
+
+  transform: translate(-50%, -50%);
+
+  transition:
+    left .08s linear,
+    top .08s linear;
+}
+
+@media(max-width:768px) {
+  .cursor,
+  .cursorRing {
+    display: none;
+  }
+}

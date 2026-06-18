@@ -1,0 +1,228 @@
+.timelineSection{
+  position:relative;
+  min-height:100vh;
+  padding:140px 8%;
+  overflow:hidden;
+  background:transparent;
+  color:#F7F4EF;
+}
+
+.timelineSection::before{
+  content:'';
+
+  position:absolute;
+
+  width:800px;
+  height:800px;
+
+  right:-200px;
+  top:100px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(215,176,106,.12),
+    transparent 70%
+  );
+
+  filter:blur(120px);
+
+  pointer-events:none;
+}
+
+.container{
+  position:relative;
+  z-index:2;
+
+  max-width:1300px;
+  margin:auto;
+}
+
+.tag{
+  color:#D7B06A;
+  letter-spacing:4px;
+  font-size:14px;
+}
+
+.title{
+  margin-top:20px;
+  margin-bottom:100px;
+
+  font-size:clamp(60px,8vw,120px);
+
+  line-height:.95;
+
+  color:#F7F4EF;
+}
+
+.title span{
+  color:#D7B06A;
+}
+
+.timeline{
+  position:relative;
+}
+
+.timeline::before{
+  content:'';
+
+  position:absolute;
+
+  left:50%;
+  top:0;
+  bottom:0;
+
+  width:2px;
+
+  background:
+  linear-gradient(
+    to bottom,
+    transparent,
+    #D7B06A,
+    transparent
+  );
+
+  transform:translateX(-50%);
+}
+
+.item{
+  display:flex;
+  align-items:center;
+
+  margin-bottom:100px;
+}
+
+.left{
+  width:45%;
+
+  text-align:right;
+
+  padding-right:50px;
+}
+
+.year{
+  font-size:42px;
+
+  color:#D7B06A;
+
+  font-weight:700;
+}
+
+.center{
+  width:10%;
+
+  display:flex;
+
+  justify-content:center;
+}
+
+.dot{
+  width:22px;
+  height:22px;
+
+  border-radius:50%;
+
+  background:#D7B06A;
+
+  box-shadow:
+  0 0 15px #D7B06A,
+  0 0 30px rgba(215,176,106,.5);
+}
+
+.right{
+  width:45%;
+
+  padding-left:50px;
+}
+
+.card{
+  background:rgba(255,255,255,.03);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  backdrop-filter:blur(20px);
+
+  border-radius:28px;
+
+  padding:35px;
+
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+
+  border-color:#D7B06A;
+
+  box-shadow:
+
+  0 0 40px
+  rgba(215,176,106,.25),
+
+  inset 0 0 20px
+  rgba(215,176,106,.08);
+}
+
+.card h3{
+  color:#F7F4EF;
+
+  font-size:28px;
+
+  margin-bottom:15px;
+}
+
+.card p{
+  color:#B8ACA1;
+
+  line-height:1.9;
+}
+
+@media(max-width:900px){
+
+  .timeline::before{
+    left:15px;
+  }
+
+  .item{
+    flex-direction:column;
+    align-items:flex-start;
+
+    padding-left:40px;
+  }
+
+  .left,
+  .right{
+    width:100%;
+
+    text-align:left;
+
+    padding:0;
+  }
+
+  .center{
+    position:absolute;
+
+    left:4px;
+  }
+
+  .card{
+    margin-top:20px;
+    animation:
+floatCard 7s ease-in-out infinite;
+  }
+
+  .title{
+    font-size:clamp(50px,12vw,80px);
+  }
+@keyframes floatCard{
+
+  0%,100%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-10px);
+  }
+
+}
+}

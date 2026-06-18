@@ -1,0 +1,334 @@
+.about{
+  position:relative;
+  min-height:100vh;
+  padding:140px 8%;
+  overflow:hidden;
+  color:#F7F4EF;
+}
+
+.bgText{
+  position:absolute;
+  top:40px;
+  left:-20px;
+
+  font-size:220px;
+  font-weight:700;
+
+  color:rgba(255,255,255,.03);
+
+  pointer-events:none;
+  user-select:none;
+}
+
+.glowOne{
+  position:absolute;
+
+  width:700px;
+  height:700px;
+
+  left:-250px;
+  top:0;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(215,176,106,.15),
+    transparent 70%
+  );
+
+  filter:blur(120px);
+}
+
+.glowTwo{
+  position:absolute;
+
+  width:600px;
+  height:600px;
+
+  right:-150px;
+  bottom:0;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(215,176,106,.12),
+    transparent 70%
+  );
+
+  filter:blur(120px);
+}
+
+.container{
+  position:relative;
+  z-index:2;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  gap:100px;
+}
+
+.left{
+  flex:1;
+}
+
+.right{
+  flex:1;
+
+  display:flex;
+  justify-content:center;
+}
+
+.tag{
+  color:#D7B06A;
+
+  letter-spacing:4px;
+  font-size:14px;
+}
+
+.heroTitle{
+  margin-top:30px;
+
+  font-size:clamp(80px,10vw,160px);
+
+  line-height:.9;
+}
+
+.heroTitle span{
+  color:#D7B06A;
+}
+
+.identity{
+  display:flex;
+  flex-wrap:wrap;
+
+  gap:12px;
+
+  margin-top:25px;
+}
+
+.identity span{
+  padding:12px 20px;
+
+  border-radius:999px;
+
+  background:rgba(255,255,255,.03);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  color:#D7B06A;
+}
+
+.story{
+  margin-top:40px;
+}
+
+.story h3{
+  margin-bottom:20px;
+
+  font-size:28px;
+
+  color:#D7B06A;
+}
+
+.story p{
+  color:#B8ACA1;
+
+  line-height:1.9;
+
+  margin-bottom:20px;
+
+  max-width:700px;
+}
+
+.educationCard{
+  margin-top:40px;
+
+  padding:30px;
+
+  border-radius:25px;
+
+  background:rgba(255,255,255,.03);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  backdrop-filter:blur(20px);
+animation:
+floatCard 6s ease-in-out infinite;
+}
+
+.educationCard h3{
+  margin-bottom:20px;
+  color:#D7B06A;
+}
+
+.educationCard p{
+  color:#B8ACA1;
+  margin-bottom:10px;
+}
+
+.imageWrapper{
+  position:relative;
+
+  width:450px;
+  height:550px;
+
+  transition:.5s;
+}
+
+.imageWrapper:hover{
+  transform:translateY(-10px);
+}
+
+.image{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+
+  border-radius:30px;
+
+  position:relative;
+  z-index:2;
+
+  box-shadow:
+  0 40px 100px rgba(0,0,0,.5);
+}
+
+.imageGlow{
+  position:absolute;
+
+  inset:-40px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(215,176,106,.25),
+    transparent 70%
+  );
+
+  filter:blur(80px);
+}
+
+.stats{
+  position:relative;
+  z-index:2;
+
+  margin-top:120px;
+
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+
+  gap:30px;
+}
+
+.stat{
+  text-align:center;
+
+  padding:40px;
+
+  background:rgba(255,255,255,.03);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  border-radius:25px;
+}
+
+.stat h3{
+  font-size:60px;
+  color:#D7B06A;
+}
+
+.stat span{
+  color:#B8ACA1;
+}
+
+.focusSection{
+  margin-top:120px;
+}
+
+.focusSection h3{
+  font-size:42px;
+  margin-bottom:40px;
+  color:#D7B06A;
+}
+
+.focusGrid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.focusCard{
+  padding:35px;
+
+  border-radius:25px;
+
+  background:rgba(255,255,255,.03);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  transition:.4s;
+  animation:
+floatCard 6s ease-in-out infinite;
+}
+
+.focusCard:hover{
+  transform:translateY(-8px);
+
+  border-color:#D7B06A;
+
+  box-shadow:
+
+  0 0 40px
+  rgba(215,176,106,.25),
+
+  inset 0 0 20px
+  rgba(215,176,106,.08);
+}
+
+.focusCard h4{
+  color:#D7B06A;
+  margin-bottom:15px;
+}
+
+.focusCard p{
+  color:#B8ACA1;
+  line-height:1.8;
+}
+
+@media(max-width:1000px){
+
+  .container{
+    flex-direction:column;
+  }
+
+  .stats{
+    grid-template-columns:1fr;
+  }
+
+  .focusGrid{
+    grid-template-columns:1fr;
+  }
+
+  .imageWrapper{
+    width:320px;
+    height:420px;
+  }
+
+  .bgText{
+    font-size:120px;
+  }
+  @keyframes floatCard{
+
+  0%,100%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-10px);
+  }
+
+}
+}

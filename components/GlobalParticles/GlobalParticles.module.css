@@ -1,0 +1,52 @@
+.particles{
+  position:fixed;
+
+  inset:0;
+
+  pointer-events:none;
+
+  z-index:0;
+
+  overflow:hidden;
+}
+
+.particle{
+  position:absolute;
+
+  width:3px;
+  height:3px;
+
+  border-radius:50%;
+
+  background:#D7B06A;
+
+  opacity:.5;
+
+  animation:
+  floatParticle 8s infinite ease-in-out;
+
+  transition:
+  transform .3s ease;
+}
+
+@keyframes floatParticle{
+
+  0%{
+    transform:
+    translateY(0px);
+    opacity:.2;
+  }
+
+  50%{
+    transform:
+    translateY(-40px);
+    opacity:.8;
+  }
+
+  100%{
+    transform:
+    translateY(0px);
+    opacity:.2;
+  }
+
+}

@@ -1,0 +1,130 @@
+/* app/globals.css */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --orange:      #E8824A;
+  --gold:        #F5C97A;
+  --white:       #F7F4EF;
+  --dark:        #090910;
+  --glass-bg:    rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.13);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--dark);
+  color: var(--white);
+  font-family: var(--font-inter, 'Inter', sans-serif);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+  position: relative;
+}
+
+/* Smooth scrollbar on desktop */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(232, 130, 74, 0.3); border-radius: 3px; }
+:root {
+  --bg: #05050d;
+  --bg-soft: #0a0a14;
+  --text: #f7f4ef;
+  --muted: #b7b7c8;
+  --accent: #8b7dff;
+  --glass: rgba(255,255,255,.04);
+  --border: rgba(255,255,255,.08);
+}
+
+.cinematicSection {
+  position: relative;
+  min-height: 100vh;
+  padding: 120px 8%;
+  overflow: hidden;
+}
+
+.cinematicGlow {
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(139,125,255,.15),
+    transparent 70%
+  );
+  filter: blur(120px);
+  pointer-events: none;
+}
+:root{
+  --text:#F7F4EF;
+  --muted:#B8ACA1;
+
+  --gold:#D7B06A;
+  --gold-soft:#C89A54;
+
+  --glass:rgba(255,255,255,.03);
+  --border:rgba(255,255,255,.08);
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:
+  radial-gradient(
+    circle at top,
+    rgba(215,176,106,.08),
+    transparent 40%
+  ),
+  #05070D;
+
+  color:#F7F4EF;
+
+  overflow-x:hidden;
+}
+:root{
+  --mouse-x:50%;
+  --mouse-y:50%;
+}
+
+body::before{
+  content:'';
+
+  position:fixed;
+
+  width:100px;
+  height:100px;
+
+  left:var(--mouse-x);
+  top:var(--mouse-y);
+
+  transform:translate(-50%,-50%);
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(215,176,106,.08),
+    transparent 70%
+  );
+
+  pointer-events:none;
+
+  z-index:0;
+
+  transition:
+  left .08s linear,
+  top .08s linear;
+}
+https://github.com/GANESHK1264/ganesh-portfolio
